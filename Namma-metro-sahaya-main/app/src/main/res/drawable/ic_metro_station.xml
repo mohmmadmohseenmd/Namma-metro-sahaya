@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Metro station icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <!-- Station building -->
+    <path android:fillColor="#7B1FA2" android:pathData="M6,40 L6,20 L24,8 L42,20 L42,40 Z"/>
+    <!-- Roof triangle highlight -->
+    <path android:fillColor="#9C27B0" android:pathData="M24,8 L42,20 L24,20 Z"/>
+    <!-- Door -->
+    <path android:fillColor="#FFFFFF" android:pathData="M18,40 L18,28 Q18,26 20,26 L28,26 Q30,26 30,28 L30,40 Z"/>
+    <!-- Windows -->
+    <path android:fillColor="#CE93D8" android:pathData="M10,22 L16,22 L16,30 L10,30 Z"/>
+    <path android:fillColor="#CE93D8" android:pathData="M32,22 L38,22 L38,30 L32,30 Z"/>
+    <!-- M logo -->
+    <path android:fillColor="#FFFFFF" android:pathData="M20,12 L22,18 L24,14 L26,18 L28,12 L28,20 L20,20 Z"/>
+</vector>

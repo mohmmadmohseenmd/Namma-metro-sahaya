@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Purple line indicator dot -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp" android:height="16dp"
+    android:viewportWidth="16" android:viewportHeight="16">
+    <path android:fillColor="#7B1FA2" android:pathData="M8,0 A8,8 0 1,0 8,16 A8,8 0 1,0 8,0 Z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M8,4 A4,4 0 1,0 8,12 A4,4 0 1,0 8,4 Z"/>
+</vector>
